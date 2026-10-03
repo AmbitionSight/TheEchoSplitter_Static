@@ -64,7 +64,7 @@ function bootShell(kit) {
     ctx.scale(dpr, dpr);
     ctx.imageSmoothingEnabled = false;                          // 像素素材保持锐利
     fit();
-    const content = await fetch(`/api/chapter${k.contentId ?? k.chapter}`).then(r => r.json()).catch(() => null);
+    const content = await fetch(`api/chapter${k.contentId ?? k.chapter}`).then(r => r.json()).catch(() => null);
     if (!content) return false;
     el('title').querySelector('h1').textContent = content.meta.title;
     el('title').querySelector('.sub').textContent = content.meta.titleEn;

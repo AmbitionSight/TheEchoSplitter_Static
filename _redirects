@@ -1,0 +1,7 @@
+# 静态托管（Cloudflare Pages 等）没有 server.js 的 /api 路由。
+# 200 = 重写：URL 不变，内容取自随部署一起发布的 JSON。
+# 目标文件由 `npm run build` 从仓库根的 content/ 复制到 public/content/。
+/api/chapter1  /content/chapter1.json  200
+/api/chapter2  /content/chapter2.json  200
+/api/chapter2b /content/chapter2b.json 200
+/api/chapter3  /content/chapter3.json  200
